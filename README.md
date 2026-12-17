@@ -8,9 +8,9 @@ Public repository for serving files remotely with stable url references.
 
 ```shell
 # shortened URL
-curl -fsSL https://go.ktbcloud.com/LBeNBT | sh
+curl -fsSL https://go.ktbcloud.com/LBeNBT | sudo sh
 # or long URL
-curl -fsSL https://raw.githubusercontent.com/bkenks/get/refs/heads/main/scripts/sh/ubuntu-srv-pre.sh | sh
+curl -fsSL https://raw.githubusercontent.com/bkenks/get/refs/heads/main/scripts/sh/ubuntu-srv-pre.sh | sudo sh
 ```
 
 ## Running Remote Scripts
