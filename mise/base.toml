@@ -2,4 +2,4 @@
 
 [shell_alias]
 c = "clear"
-r = 'exec "$SHELL" -l'
+rl = 'exec "$SHELL" -l'
